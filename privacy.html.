@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Crown Backup - Privacy Policy</title>
+</head>
+<body>
+    <h1>Privacy Policy</h1>
+
+    <p>Crown Backup is a personal-use application
+    that uses rclone to store and restore project
+    backups in the owner's Google Drive account.</p>
+
+    <p>Google Drive access is limited to files
+    created or authorized by the application.</p>
+
+    <p>The application does not sell or share
+    Google user data with third parties.</p>
+
+    <p>Authentication credentials are stored
+    locally on the owner's computer.</p>
+
+    <p>The owner can revoke access at any time
+    through Google Account settings.</p>
+
+    <a href="index.html">Home</a>
+</body>
+</html>
